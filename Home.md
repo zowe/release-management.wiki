@@ -1,4 +1,3 @@
 Welcome to the release-management wiki!
 
-
-1. Name change to "**Zowe**"
+This document describes the release management process which will be used for the Zowe release.
