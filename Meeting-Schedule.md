@@ -1,6 +1,6 @@
 **Meeting Format**
 
-Roundtable
+# Roundtable
 
 * Short (less than 1 minute) description of work in the past week.
 
