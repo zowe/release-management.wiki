@@ -1,4 +1,4 @@
-[Zowe Meeting Schedules](https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-08-23)
+**Meeting Format**
 
 Roundtable
 
@@ -15,3 +15,5 @@ New Topics
 Open Discussion Topics
 
 * Any topics that do not need to be addressed in the short term.
+
+[Zowe Meeting Schedules](https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-08-23)
