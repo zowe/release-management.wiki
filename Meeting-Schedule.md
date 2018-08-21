@@ -1,2 +1,1 @@
-
-Meeting Schedule
+[Zowe Meeting Schedules](https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-08-23)
