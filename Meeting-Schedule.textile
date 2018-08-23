@@ -1,4 +1,4 @@
-# [Zowe Meeting Schedules](https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-08-23)
+https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-08-27
 
 
 ### CI/CD Squad Meetings
