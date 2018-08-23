@@ -1,13 +1,14 @@
 {| class="wikitable"
-|+ Caption: Squad Meetings
+|+ Squad Meetings
 |-
 ! header1
 ! header2
 ! header3
 |-
 | CI/CD Squad
-| row1cell2
-| row1cell3
+| Onboarding Squad
+| Core Squad
+| API Mediation Layer Squad
 |-
 | row2cell1
 | row2cell2
