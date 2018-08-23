@@ -1,7 +1,7 @@
 {| class="wikitable"
 |+ Squad Meetings
 |-
-! header1
+! Squad Name
 ! header2
 ! header3
 ! header4
