@@ -1,5 +1,5 @@
 {| class="wikitable"
-|+ Caption: example table
+|+ Caption: Squad Meetings
 |-
 ! header1
 ! header2
