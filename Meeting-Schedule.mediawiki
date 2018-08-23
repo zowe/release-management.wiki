@@ -6,9 +6,9 @@
 ! header3
 ! header4
 |-
-| col1cell2
-| row1cell3
-| row1cell4
+| 
+| 
+| 
 |-
 | Core Squad
 | Onboarding Squad
