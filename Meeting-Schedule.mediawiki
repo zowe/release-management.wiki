@@ -10,8 +10,11 @@
 | Core Squad
 |-
 | Onboarding Squad
+|-
 | API Mediation Layer Squad
+|-
 | CI/CD Squad
+|-
 |}
 
 
