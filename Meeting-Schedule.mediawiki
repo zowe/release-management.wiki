@@ -24,6 +24,5 @@
 |-
 |}
 
-[http://www.example.com/ Official website]
+[https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-08-27/ Calendar]
 
-[Link to Meeting Calendar](https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-08-27)
