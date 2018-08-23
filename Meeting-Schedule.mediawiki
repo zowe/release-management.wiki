@@ -1,5 +1,5 @@
 {| class="wikitable"
-|+ Squad Meetings
+|+ Squad Day/Time (Eastern)
 |-
 ! Squad Name
 ! Day 1
@@ -7,8 +7,8 @@
 |-
 |-
 | Core
-| Monday 9:00 - 9:30 a.m. Eastern
-| Tuesday 11:00 - 11:30 a.m. Eastern
+| Monday 9:00 - 9:30 a.m.
+| Tuesday 11:00 - 11:30 a.m.
 |-
 | Onboarding
 | 
