@@ -6,19 +6,19 @@
 ! Day 2
 |-
 |-
-| Core Squad
+| Core
 | Monday 9:00 - 9:30 a.m. Eastern
 | Tuesday 11:00 - 11:30 a.m. Eastern
 |-
-| Onboarding Squad
+| Onboarding
 | 
 | 
 |-
-| API Mediation Layer Squad
+| API Mediation Layer
 | 
 | 
 |-
-| CI/CD Squad
+| CI/CD
 | 
 | 
 |-
