@@ -4,7 +4,7 @@
 ! Squad Name
 ! Day 1
 ! Day 2
-! header4
+! Day 3
 |-
 |-
 | Core Squad
