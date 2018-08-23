@@ -11,12 +11,15 @@
 | Core - Web UI Framework
 | 
 | 
+|
 |-
 | Core - CLI
 | 
+|
 | 
 |-
 | Onboarding
+|
 | 
 | 
 |-
@@ -27,6 +30,7 @@
 | CI/CD
 | Monday 9:00 - 9:30 a.m.
 | Tuesday 11:00 - 11:30 a.m.
+|
 |-
 |}
 
