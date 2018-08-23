@@ -29,7 +29,7 @@
 |-
 | CI/CD
 | Monday 9:00 - 9:30 a.m.
-| Tuesday 11:00 - 11:30 a.m.
+| Thursday 11:00 - 11:30 a.m.
 |
 |-
 |}
