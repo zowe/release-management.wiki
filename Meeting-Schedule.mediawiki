@@ -7,8 +7,8 @@
 |-
 |-
 | Core
-| Monday 9:00 - 9:30 a.m.
-| Tuesday 11:00 - 11:30 a.m.
+| 
+| 
 |-
 | Onboarding
 | 
@@ -19,10 +19,9 @@
 | 
 |-
 | CI/CD
-| 
-| 
+| Monday 9:00 - 9:30 a.m.
+| Tuesday 11:00 - 11:30 a.m.
 |-
 |}
 
 [https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-08-27/ Link to Calendar]
-
