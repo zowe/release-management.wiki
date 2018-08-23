@@ -6,14 +6,15 @@
 ! header3
 ! header4
 |-
-| CI/CD Squad
-| Onboarding Squad
-| Core Squad
-| API Mediation Layer Squad
+| row1cell1
+| row1cell2
+| row1cell3
+| row1cell4
 |-
-| row2cell1
-| row2cell2
-| row2cell3
+| Core Squad
+| Onboarding Squad
+| API Mediation Layer Squad
+| CI/CD Squad
 |}
 
 
