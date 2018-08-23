@@ -2,8 +2,8 @@
 |+ Squad Meetings
 |-
 ! Squad Name
-! header2
-! header3
+! Day 1
+! Day 2
 ! header4
 |-
 |-
