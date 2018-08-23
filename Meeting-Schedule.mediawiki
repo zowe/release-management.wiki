@@ -6,7 +6,7 @@
 ! Day 2
 |-
 |-
-| Core - Web UI Framwork
+| Core - Web UI Framework
 | 
 | 
 |-
