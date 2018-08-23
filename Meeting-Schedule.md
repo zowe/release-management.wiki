@@ -23,3 +23,5 @@
 | 
 |-
 |}
+
+[Link to Meeting Calendar](https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-08-27)
