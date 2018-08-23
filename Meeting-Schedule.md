@@ -1,6 +1,4 @@
 
-"Meeting Schedule":https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-08-27
-
 {| class="wikitable"
 |+ Caption: example table
 |-
