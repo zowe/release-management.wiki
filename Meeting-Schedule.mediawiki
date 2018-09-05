@@ -51,4 +51,4 @@
 
 [https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-08-27/ --> Link to Calendar]
 
-[https://github.com/zowe/community/ -- Meeting Minutes]
+[https://github.com/zowe/community/ --> Meeting Minutes]
