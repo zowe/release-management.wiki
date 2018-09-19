@@ -12,7 +12,7 @@
 |-
 |-
 |-
-| ZLC
+| [https://github.com/zowe/zlc/tree/master/meetings ZLC]
 | 
 | 10:00 - 10:30 a.m.
 |
