@@ -40,7 +40,7 @@
 | 5:00 - 5:30 a.m.
 | 5:00 - 5:30 a.m.
 |-
-| [https://github.com/zowe/community/tree/master/CI-CD/Meeting%20Minutes%20and%20Recordings --> CI/CD]
+| [https://github.com/zowe/community/tree/master/CI-CD/Meeting%20Minutes%20and%20Recordings CI/CD]
 | 9:00 - 9:30 a.m.
 | 
 |
