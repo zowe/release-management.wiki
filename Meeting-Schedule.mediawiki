@@ -1,7 +1,7 @@
 {| class="wikitable"
 |+ Squad Day/Time (Eastern)
 |-
-! Squad Name
+! Meeting Minutes
 ! Monday
 ! Tuesday
 ! Wednesday
