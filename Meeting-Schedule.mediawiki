@@ -1,6 +1,6 @@
 {| class="wikitable"
 |+ Squad Day/Time (Eastern)
-
+|-
 |-
 ! Meeting Minutes
 ! Monday
