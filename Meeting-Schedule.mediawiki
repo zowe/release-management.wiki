@@ -1,6 +1,6 @@
 {| class="wikitable"
 |+ Squad Day/Time (Eastern)
-[https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-09-01/ Calendar]
+|+ [https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-09-01/ Calendar]
 |-
 ! Meeting Minutes
 ! Monday
