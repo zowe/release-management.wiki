@@ -33,7 +33,7 @@
 | 11:30 - 12:00 pm
 | 11:30 - 12:00 pm
 |-
-| Onboarding
+| [https://github.com/zowe/community/blob/master/Onboarding/Meeting%20Minutes Onboarding]
 |
 | 9:30 - 10:00 a.m.
 | 
