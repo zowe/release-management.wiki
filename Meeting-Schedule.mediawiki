@@ -56,4 +56,4 @@
 |-
 |}
 
-[https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-09-01/ --> Link to Calendar]
+[https://lists.openmainframeproject.org/g/zowe-dev/calendar?calstart=2018-10-01/ --> Link to Calendar]
