@@ -12,6 +12,13 @@
 |-
 |-
 |-
+| [https://github.com/zowe/community/tree/master/Playbacks Squad Playbacks]
+| 
+| 
+| 
+| 
+| 
+|-
 | [https://github.com/zowe/zlc/tree/master/meetings ZLC]
 | 
 | 
