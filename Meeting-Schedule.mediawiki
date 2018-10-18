@@ -28,7 +28,7 @@
 |-
 | [https://github.com/zowe/community/tree/master/Core%20Web%20UI/Meeting%20Minutes%20and%20Recordings Core - Web UI Framework]
 | 
-| 10:00 - 10:30 a.m.
+| 8:00 - 9:00 a.m.
 |
 | 
 | 
