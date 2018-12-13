@@ -34,11 +34,11 @@
 | 
 |-
 | Core - CLI
-| 11:30 - 11:45 pm
-| 11:30 - 11:45 pm
-| 11:30 - 11:45 pm
-| 11:30 - 11:45 pm
-| 11:30 - 11:45 pm
+| 11:30 - 11:45 am
+| 11:30 - 11:45 am
+| 11:30 - 11:45 am
+| 11:30 - 11:45 am
+| 11:30 - 11:45 am
 |-
 | [https://github.com/zowe/community/blob/master/Onboarding/Meeting%20Minutes Onboarding]
 |
