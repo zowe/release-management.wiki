@@ -33,7 +33,7 @@
 | 
 | 
 |-
-| Documentation
+| [https://github.com/zowe/community/tree/master/Docs/Meeting%20Minutes%20and%20Recordings Documentation]
 | 
 | 
 | 9:30 - 10:00 am
