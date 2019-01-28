@@ -63,7 +63,7 @@
 |-
 | [https://github.com/zowe/community/tree/master/CI-CD/Meeting%20Minutes%20and%20Recordings CI/CD]
 | 
-| 10:00 - 10:30 a.m.
+| 9:00 - 9:30 a.m.
 |
 | 11:00 - 11:30 a.m.
 |
