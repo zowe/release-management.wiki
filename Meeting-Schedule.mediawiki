@@ -41,11 +41,11 @@
 | 
 |-
 | Core - CLI
+| 9:30 - 10 am EST
 | 
+| 9:30 - 10 am EST
 | 
-| 
-| 
-| 
+| 9:30 - 10 am EST
 |-
 | [https://github.com/zowe/community/blob/master/Onboarding/Meeting%20Minutes Onboarding]
 |
